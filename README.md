@@ -16,7 +16,11 @@
 │       └── ceo-office/
 │           └── performance.md
 ├── quanttide-academy/     # 法人主体
-└── quanttide-class/       # 法人主体
+├── quanttide-class/       # 法人主体（班级集体绩效）
+│   └── group/
+│       ├── vibe-coding/           # AI编程班
+│       ├── ai-creative/           # AI创意班
+│       └── production-internship/ # 生产实习班
 ```
 
 - 一级目录：法人主体，当前为 `quanttide-tech`、`quanttide-academy`、`quanttide-class`

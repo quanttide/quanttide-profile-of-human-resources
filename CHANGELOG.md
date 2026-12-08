@@ -2,13 +2,12 @@
 
 ## [Unreleased]
 
-- 重定义目录结构：一级法人主体（quanttide-tech、quanttide-academy、quanttide-class），二级具体人员，三级固定 training.md（培训）与 performance.md（绩效）；
-- `quanttide-tech/` 下分 `staff/`（个人）与 `group/`（集体）两组：staff 收录 zhangguo、linliting、luoxiyun、mengjinman 四人 performance.md；group 新增 `ceo-office/`（CEO办公室集体绩效，含 W49 集体成果与未闭环项）；
+- 重定义目录结构：一级法人主体（quanttide-tech、quanttide-academy、quanttide-class），二级 staff/group 两组，人员目录下固定 training.md（培训）与 performance.md（绩效）；
+- 新增 `quanttide-tech/staff/` 四人 performance.md（zhangguo、linliting、luoxiyun、mengjinman，以 2026-W49 群聊记录为首批条目）；新增 `quanttide-tech/group/ceo-office/` 集体绩效（W49 集体成果与未闭环项）；
+- 新增 `quanttide-class/group/` 三个班级集体绩效单元：vibe-coding（AI编程班）、ai-creative（AI创意班）、production-internship（生产实习班），performance.md 首节登记观测群 chat_id 与成员规模，绩效记录待首批拉取；
 - 同步更新 README，新增 AGENTS.md（目录结构与工作规则）。
 - 删除 `quanttide-founder/`：创始人绩效正本退出档案仓；
-- 迁出 `quanttide-tech/`：公司简介与主营业务、全栈工程师绩效标准、实习与兼职岗位编制并入案例集仓 `quanttide-gallery-of-human-resources`（按 performance/、plan/ 主题归位）。
-
-- 创始人绩效主线追加校准：研发平台从投入期走过产出拐点（时滞属性成文）；qtcloud-media 增市场校准——第一条朝外的线，明确知道市场有需求；叙事沉淀去向定为宣传册体系（商业计划书已并入，不再单独成书）。
+- 迁出 `quanttide-tech/`（档案内容）：公司简介与主营业务、全栈工程师绩效标准、实习与兼职岗位编制并入案例集仓 `quanttide-gallery-of-human-resources`（按 performance/、plan/ 主题归位）。
 
 ## [0.4.0] - 2026-10-30
 
