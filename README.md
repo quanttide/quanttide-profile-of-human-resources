@@ -20,7 +20,8 @@
 │       ├── qinyuexin/    # 实训基地成员（联盟账号），以下同
 │       ├── lijiehan/
 │       ├── fengliangqin/
-│       └── panmengyuan/
+│       ├── panmengyuan/
+│       └── liuyuejun/  # 实训基地秘书长（编外观测）
 ├── quanttide-institute/   # 法人主体
 │   └── staff/
 │       ├── linjiaju/
