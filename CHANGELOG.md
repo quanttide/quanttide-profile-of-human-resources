@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- 重定义目录结构：一级法人主体（quanttide-tech、quanttide-academy、quanttide-class），二级具体人员，三级固定 training.md（培训）与 performance.md（绩效）；
+- 同步更新 README，新增 AGENTS.md（目录结构与工作规则）。
 - 删除 `quanttide-founder/`：创始人绩效正本退出档案仓；
 - 迁出 `quanttide-tech/`：公司简介与主营业务、全栈工程师绩效标准、实习与兼职岗位编制并入案例集仓 `quanttide-gallery-of-human-resources`（按 performance/、plan/ 主题归位）。
 
