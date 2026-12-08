@@ -4,7 +4,9 @@
 
 - 重定义目录结构：一级法人主体（quanttide-tech、quanttide-academy、quanttide-class），二级 staff/group 两组，人员目录下固定 training.md（培训）与 performance.md（绩效）；
 - 新增 `quanttide-tech/staff/` 四人 performance.md（zhangguo、linliting、luoxiyun、mengjinman，以 2026-W49 群聊记录为首批条目）；新增 `quanttide-tech/group/ceo-office/` 集体绩效（W49 集体成果与未闭环项）；
-- 新增 `quanttide-class/group/` 三个班级集体绩效单元：vibe-coding（AI编程班）、ai-creative（AI创意班）、production-internship（生产实习班），performance.md 首节登记观测群 chat_id 与成员规模，绩效记录待首批拉取；
+- 新增 `quanttide-academy/staff/` 四名实训基地成员（qinyuexin、lijiehan、fengliangqin、panmengyuan）：以三班近 30 天发言统计为首批条目，按联盟账号归属识别；
+- mengjinman 绩效统一记在 quanttide-tech/staff（公司主体），增设实训基地线分节（联盟号班级群活动）；原拟在 quanttide-academy/staff 下分记的方案作废；
+- 新增 `quanttide-institute/`（法人主体）：linjiaju、baoyuhang 自 quanttide-academy/staff 移入；
 - 同步更新 README，新增 AGENTS.md（目录结构与工作规则）。
 - 删除 `quanttide-founder/`：创始人绩效正本退出档案仓；
 - 迁出 `quanttide-tech/`（档案内容）：公司简介与主营业务、全栈工程师绩效标准、实习与兼职岗位编制并入案例集仓 `quanttide-gallery-of-human-resources`（按 performance/、plan/ 主题归位）。

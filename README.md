@@ -15,7 +15,16 @@
 │   └── group/             # 集体绩效：一个单元一个目录
 │       └── ceo-office/
 │           └── performance.md
-├── quanttide-academy/     # 法人主体
+├── quanttide-academy/     # 法人主体（实训基地）
+│   └── staff/
+│       ├── qinyuexin/    # 实训基地成员（联盟账号），以下同
+│       ├── lijiehan/
+│       ├── fengliangqin/
+│       └── panmengyuan/
+├── quanttide-institute/   # 法人主体
+│   └── staff/
+│       ├── linjiaju/
+│       └── baoyuhang/
 ├── quanttide-class/       # 法人主体（班级集体绩效）
 │   └── group/
 │       ├── vibe-coding/           # AI编程班
