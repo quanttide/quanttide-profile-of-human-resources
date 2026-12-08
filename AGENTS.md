@@ -3,7 +3,7 @@
 ## 目录结构
 
 - 一级目录为法人主体：`quanttide-tech/`、`quanttide-academy/`、`quanttide-class/`
-- 二级目录为具体人员，一人一个目录
+- 二级目录为具体人员，一人一个目录，目录名为本人邮箱用户名（拼音）；现阶段人员记录在 `quanttide-tech/` 下，其他主体暂无人员
 - 人员目录下固定两份文档：`training.md`（培训）、`performance.md`（绩效）
 
 ## 工作规则
