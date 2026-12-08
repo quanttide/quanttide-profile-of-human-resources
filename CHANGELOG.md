@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 - 重定义目录结构：一级法人主体（quanttide-tech、quanttide-academy、quanttide-class），二级具体人员，三级固定 training.md（培训）与 performance.md（绩效）；
-- 新增 `quanttide-tech/` 人员记录（zhangguo、linliting、luoxiyun、mengjinman）：performance.md 以 2026-W49 群聊记录为首批条目（事实层，待本人校准）；
+- `quanttide-tech/` 下分 `staff/`（个人）与 `group/`（集体）两组：staff 收录 zhangguo、linliting、luoxiyun、mengjinman 四人 performance.md；group 新增 `ceo-office/`（CEO办公室集体绩效，含 W49 集体成果与未闭环项）；
 - 同步更新 README，新增 AGENTS.md（目录结构与工作规则）。
 - 删除 `quanttide-founder/`：创始人绩效正本退出档案仓；
 - 迁出 `quanttide-tech/`：公司简介与主营业务、全栈工程师绩效标准、实习与兼职岗位编制并入案例集仓 `quanttide-gallery-of-human-resources`（按 performance/、plan/ 主题归位）。
