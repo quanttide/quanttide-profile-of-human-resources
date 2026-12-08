@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- 删除 `quanttide-founder/`：创始人绩效正本退出档案仓；
+- 迁出 `quanttide-tech/`：公司简介与主营业务、全栈工程师绩效标准、实习与兼职岗位编制并入案例集仓 `quanttide-gallery-of-human-resources`（按 performance/、plan/ 主题归位）。
+
 - 创始人绩效主线追加校准：研发平台从投入期走过产出拐点（时滞属性成文）；qtcloud-media 增市场校准——第一条朝外的线，明确知道市场有需求；叙事沉淀去向定为宣传册体系（商业计划书已并入，不再单独成书）。
 
 ## [0.4.0] - 2026-10-30
